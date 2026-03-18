@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+ENV/
+env/
+
+# Sensitive Data - NEVER COMMIT THESE
+slack_users_mapping.json
+migration_progress.json
+*.log
+user_fetch.log
+enhanced_migration.log
+migration.log
+
+# Temporary Files
+slack_files_temp/
+*.tmp
+*.temp
+
+# Credentials (if accidentally created as files)
+.env
+.env.local
+credentials.txt
+tokens.txt
+secrets.txt
+
+# Slack Export Data (may contain private information)
+# Comment out if you want to commit your exports
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Test outputs
+test_output/
+output/
+
